@@ -9,7 +9,7 @@ binding = "ASSETS"
 [[d1_databases]]
 binding = "DB"
 database_name = "boule-app"
-database_id = "HIER_D1_DATABASE_ID_EINTRAGEN"
+database_id = "b220c976-eaa8-4dcb-87d4-3afe05ba1859"
 
 [vars]
 ACCESS_TEAM_DOMAIN = "HIER-DEIN-TEAM.cloudflareaccess.com"
