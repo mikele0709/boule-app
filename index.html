@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="Boule Ergebnisse, Termine und Gewinner der Saison 2026–2027">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Boule 2026–2027</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brandmark">●</div>
+    <div><div class="eyebrow">PÉTANQUE · CLUB</div><h1>Boule <span>2026–2027</span></h1></div>
+    <div class="season-pill">SAISON</div>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">WILLKOMMEN</p><h2>Alles rund um unsere Boule-Saison.</h2><p class="muted">Ergebnisse, Spieltage und Gewinner auf einen Blick.</p></div>
+      <div class="boule-art" aria-hidden="true"><i></i><b></b><em></em></div>
+    </section>
+    <nav class="tabs" aria-label="Hauptnavigation">
+      <button class="tab active" data-view="individual">Einzel</button>
+      <button class="tab" data-view="teams">Mannschaft</button>
+      <button class="tab" data-view="dates">Termine</button>
+      <button class="tab" data-view="winners">Gewinner</button>
+      <button class="tab" data-view="stats">Statistik</button>
+      <button class="tab" data-view="news">Mitteilungen</button>
+    </nav>
+    <section id="content" aria-live="polite"><div class="loading">Ergebnisdaten werden geladen …</div></section>
+    <footer><span>Boule 2026–2027</span><span>Öffentliche Ansicht · nur zum Lesen</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

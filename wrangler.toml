@@ -1,0 +1,16 @@
+name = "boule-lehe-spaden"
+main = "worker.js"
+compatibility_date = "2026-12-14"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "boule-app"
+database_id = "HIER_D1_DATABASE_ID_EINTRAGEN"
+
+[vars]
+ACCESS_TEAM_DOMAIN = "HIER-DEIN-TEAM.cloudflareaccess.com"
+ACCESS_AUD = "HIER_APPLICATION_AUD_TAG"
